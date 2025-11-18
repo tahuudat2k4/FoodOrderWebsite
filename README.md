@@ -15,7 +15,12 @@ A full-stack food ordering web application built with the MERN stack (MongoDB, E
 - [Screenshots](#screenshots)
 - [Contributing](#contributing)
 - [License](#license)
-
+## UI
+<img width="2846" height="1444" alt="image" src="https://github.com/user-attachments/assets/96e70535-c8b3-46c2-864d-758fdcbf8740" />
+<img width="2845" height="1447" alt="image" src="https://github.com/user-attachments/assets/297bb8f5-e20b-487f-8d0c-7cdf72f45a2f" />
+<img width="2845" height="1273" alt="image" src="https://github.com/user-attachments/assets/caa63189-d553-4224-97a8-40a7e0036ef3" />
+<img width="2847" height="1443" alt="image" src="https://github.com/user-attachments/assets/5d8d53e5-9883-40a1-a5bb-dcf2be0e5460" />
+<img width="2850" height="1443" alt="image" src="https://github.com/user-attachments/assets/d4ef8017-ad39-44d7-924b-6ec8ee50db08" />
 ## ✨ Features
 
 ### Customer Features (Frontend)
